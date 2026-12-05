@@ -2,3 +2,8 @@
 id-input:modalias:input:*vCAFEpA301*
  ID_INPUT_ACCELEROMETER=0
  ID_INPUT_JOYSTICK=1
+
+# Simnet SHB-100 Handbrake
+id-input:modalias:input:*vCAFEpA401*
+ ID_INPUT_ACCELEROMETER=0
+ ID_INPUT_JOYSTICK=1
